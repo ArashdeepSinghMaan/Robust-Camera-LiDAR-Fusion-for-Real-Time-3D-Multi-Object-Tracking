@@ -1,0 +1,9 @@
+Scenario,Ground method,Method,MOTA,HOTA,FP,FN,clusters_per_frame,ground_ms
+urban_straight,height,LiDAR only,-0.1516,0.3388,742,723,11.512,0.077
+urban_straight,height,Fusion + Ego Motion,0.9175,0.5949,17,82,11.512,0.077
+urban_straight,ransac,LiDAR only,-0.1477,0.339,741,719,11.82,2.6543
+urban_straight,ransac,Fusion + Ego Motion,0.9175,0.5953,17,82,11.82,2.6543
+stop_and_go,height,LiDAR only,-0.1555,0.3041,877,701,14.688,0.1582
+stop_and_go,height,Fusion + Ego Motion,0.7788,0.4852,75,218,14.688,0.1582
+stop_and_go,ransac,LiDAR only,-0.1409,0.3006,881,677,14.908,2.7262
+stop_and_go,ransac,Fusion + Ego Motion,0.8212,0.5147,66,171,14.908,2.7262

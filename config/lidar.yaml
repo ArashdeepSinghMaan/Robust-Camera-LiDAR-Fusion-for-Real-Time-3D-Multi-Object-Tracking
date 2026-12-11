@@ -1,0 +1,19 @@
+lidar_processor_node:
+  ros__parameters:
+    base_frame: base_link
+    roi: [0.0, 50.0, -20.0, 20.0, -2.0, 5.0]   # x_min x_max y_min y_max z_min z_max (base_link)
+    ground_method: ransac                      # ransac | height
+    ground_height_threshold: 0.25
+    ransac_dist: 0.18
+    ransac_iters: 60
+    ransac_max_tilt_deg: 12.0
+    voxel: 0.12
+    noise_min_neighbors: 2
+    noise_radius: 0.5
+    cluster_tolerance: 0.55
+    cluster_z_scale: 0.45
+    min_cluster_points: 4
+    max_cluster_points: 6000
+    max_object_height: 3.2
+    max_object_length: 7.5
+    min_object_height: 0.35

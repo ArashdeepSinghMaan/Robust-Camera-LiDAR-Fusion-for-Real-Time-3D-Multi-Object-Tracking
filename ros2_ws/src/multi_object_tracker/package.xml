@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>multi_object_tracker</name>
+  <version>1.0.0</version>
+  <description>Kalman-filter 3D multi-object tracker with ego-motion compensation</description>
+  <maintainer email="you@example.com">maintainer</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>tracking_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-scipy</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

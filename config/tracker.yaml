@@ -1,0 +1,34 @@
+tracker_node:
+  ros__parameters:
+    odom_frame: odom
+    base_frame: base_link
+    prediction_timeout: 0.25
+    use_kalman: true
+    association: hungarian
+    ego_compensation: true
+    min_hits: 3                 # see results/metrics/tracker_sweep.csv (2 / 10 is marginally better)
+    max_age: 5
+    output_coast: 2
+    max_match_distance: 3.0
+    mahalanobis_gate: 16.27     # chi2(3 dof, 0.999)
+    q_pos: 0.1
+    q_vel: 2.0                  # tuned: results/metrics/process_noise_sweep.csv
+    init_vel_sigma: 6.0
+    class_mismatch_cost: 2.0
+    min_init_confidence: 0.3
+    max_unsupported: 15
+    max_unsupported_tentative: 2
+
+visualization_node:
+  ros__parameters:
+    trail_length: 30
+
+dynamic_map_node:
+  ros__parameters:
+    prediction_horizon: 2.0
+    prediction_step: 0.25
+    inflation: 0.3
+    resolution: 0.2
+    width_m: 60.0
+    height_m: 40.0
+    min_confidence: 0.4

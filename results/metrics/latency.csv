@@ -1,0 +1,12 @@
+Module,mean_ms,p95_ms
+LiDAR: roi,0.4304,0.5801
+LiDAR: ground,2.8798,3.5771
+LiDAR: voxel_noise,13.5625,20.1037
+LiDAR: cluster,9.9791,15.3896
+LiDAR: objects,3.7014,5.257
+LiDAR processing (total),30.5532,43.6243
+Fusion (projection + association),1.7154,2.9047
+Tracking (KF + Hungarian + lifecycle),0.5756,0.9557
+Total excl. camera detector,32.8442,46.4781
+Throughput excl. detector (FPS),30.4468,
+LiDAR points per scan (mean),23170.1445,

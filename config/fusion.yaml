@@ -1,0 +1,22 @@
+fusion_node:
+  ros__parameters:
+    base_frame: base_link
+    sync_slop: 0.05            # s, approximate-time synchronisation window
+    camera_timeout: 0.3        # s without camera -> LiDAR-only mode
+    lidar_timeout: 0.3         # s without LiDAR  -> camera-only mode
+    association: robust
+    assignment: hungarian
+    w_bbox: 0.35               # C_ij = w_b (1-IoU) + w_z C_depth + w_c C_class + w_p (1 - frac_inside)
+    w_depth: 0.25
+    w_class: 0.15
+    w_inside: 0.25
+    association_threshold: 0.6
+    min_lidar_points: 3
+    max_depth_difference: 0.6  # relative |Z_cam - Z_lidar| / Z_cam
+    camera_fallback: true
+    lidar_fallback: true
+    w_conf_cam: 0.4            # C_fused = w_c C_c + w_l C_l + w_a C_a
+    w_conf_lidar: 0.3
+    w_conf_assoc: 0.3
+    fused_pos_sigma: 0.25
+    lidar_pos_sigma: 0.35

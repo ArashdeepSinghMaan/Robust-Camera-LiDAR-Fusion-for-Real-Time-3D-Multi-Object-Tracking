@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cltrack"
+version = "1.0.0"
+description = "ROS-independent core of the camera-LiDAR 3D multi-object tracking pipeline"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.21", "scipy>=1.8"]
+
+[project.optional-dependencies]
+eval = ["pandas", "matplotlib", "motmetrics", "opencv-python"]
+
+[tool.setuptools]
+packages = ["cltrack"]

@@ -1,0 +1,17 @@
+# Snippet for a Nav2 local costmap: consume predicted dynamic obstacles as an observation source.
+local_costmap:
+  local_costmap:
+    ros__parameters:
+      plugins: ["voxel_layer", "dynamic_obstacle_layer", "inflation_layer"]
+      dynamic_obstacle_layer:
+        plugin: "nav2_costmap_2d::ObstacleLayer"
+        enabled: true
+        observation_sources: predicted
+        predicted:
+          topic: /dynamic_obstacles_cloud
+          data_type: "PointCloud2"
+          marking: true
+          clearing: false
+          max_obstacle_height: 2.0
+          obstacle_max_range: 50.0
+          observation_persistence: 0.0

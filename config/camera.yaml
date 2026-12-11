@@ -1,0 +1,9 @@
+camera_detector_node:
+  ros__parameters:
+    model_path: models/yolo11n_fp16.engine   # .pt / .onnx / .engine (TensorRT) all accepted
+    image_topic: /camera/image_rect_color
+    confidence_threshold: 0.25
+    iou_threshold: 0.5
+    image_size: 640
+    device: "cuda:0"
+    half: true
